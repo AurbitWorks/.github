@@ -1,0 +1,9 @@
+# Exact versions used to build the approved asset package (2026-11-30).
+CairoSVG==2.9.1
+fonttools==4.69.1
+pillow==13.0.0
+shapely==2.2.0
+uharfbuzz==0.57.0
+brotli==1.2.1
+# README preview (brand/source/preview_readme.py)
+Markdown==3.11.4
